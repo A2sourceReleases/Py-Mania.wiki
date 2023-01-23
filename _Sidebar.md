@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 ## Test
-[Chart Editor]
-[test]
+- [[Chart Editor]]
+- [[test]]
